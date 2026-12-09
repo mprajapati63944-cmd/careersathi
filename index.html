@@ -86,20 +86,23 @@
   <section id="waitlist" class="waitlist">
     <h2>Be the first to try CareerSathi</h2>
     <p>We are building this with fresh graduates. Join the waitlist and tell us what would help you most.</p>
-    <form class="waitlist-form" action="https://formspree.io/f/mdezaewe" method="POST">
-        <label for="email" class="sr-only">Email address</label>
-        <input id="email" type="email" name="email" placeholder="Your email address" required>
-        <button type="submit" class="btn">Join waitlist</button>
+    <form id="waitlist-form" class="waitlist-form">
+      <label for="email" class="sr-only">Email address</label>
+      <input id="email" type="email" name="email" placeholder="Your email address" required maxlength="254" autocomplete="email">
+      <button type="submit" id="waitlist-button" class="btn">Join waitlist</button>
     </form>
+    <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+    <p class="form-note">We will only use your email to tell you when CareerSathi launches.</p>
   </section>
 
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div>CareerSathi © 2026</div>
-      <div>Guidance, 99.9% guarantee of selection.</div>
+      <div>Guidance, not a guarantee of selection.</div>
     </div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
