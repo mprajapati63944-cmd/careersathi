@@ -7,4 +7,3 @@ Files:
 - `style.css` : all colors, fonts and layout
  
 No installation needed. Open `index.html` in a browser to preview.
- 
