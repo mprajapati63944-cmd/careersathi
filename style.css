@@ -212,3 +212,9 @@ h1, h2, h3, p { margin: 0; }
 .form-message.error { color: #B3261E; }
 .form-note { font-size: 14px; color: #55555E; }
 .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* ---------- Top bar links (shared) ---------- */
+.nav-right { display: flex; align-items: center; gap: 20px; }
+.nav-link { font-weight: 600; font-size: 15px; }
+.nav-link:hover { color: var(--accent); }
+@media (max-width: 480px) { .nav-right { gap: 12px; } .logo { font-size: 22px; } }
