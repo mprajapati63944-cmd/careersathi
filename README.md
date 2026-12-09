@@ -6,5 +6,7 @@ Files:
 - `index.html` : the page content
 - `style.css` : shared colors, fonts and layout
 - `resume.html`, `resume.css`, `resume.js` : Resume Services page
+- `guidance.html`, `guidance.css`, `guidance.js`, `quiz-data.js` : Career Guidance page (quiz questions and roles are in `quiz-data.js`)
+- `config.js` : Supabase URL and publishable key (used by the guidance page)
  
 No installation needed. Open <a href="https://mprajapati63944-cmd.github.io/careersathi/"> careersathi</a> in a browser to preview.
