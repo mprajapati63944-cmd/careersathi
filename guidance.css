@@ -1,0 +1,94 @@
+/* ===== Career Guidance page (extra styles; base styles are in style.css) ===== */
+
+/* ---------- Two ways to start ---------- */
+.choices { padding-top: 0; padding-bottom: 72px; }
+.choice-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.choice-grid .card { text-decoration: none; }
+.choice-tag { font-size: 14px; font-weight: 600; color: var(--accent); }
+
+/* ---------- Quiz ---------- */
+.quiz-section { background: var(--card-bg); padding: 72px 0; }
+.quiz-wrap { max-width: 680px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 16px; }
+.quiz-wrap h2 { font-size: 36px; }
+
+#quiz-box {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.quiz-count { font-weight: 600; color: var(--text-soft); font-size: 15px; }
+
+.progress { height: 8px; background: var(--border); border-radius: 8px; overflow: hidden; }
+.progress-fill { height: 100%; background: var(--accent); transition: width 0.2s; }
+
+.quiz-question { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.quiz-question legend { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; margin-bottom: 14px; padding: 0; }
+
+.quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  min-height: 24px;
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 17px;
+}
+.quiz-option:hover { border-color: var(--accent); }
+.quiz-option input { width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--accent); }
+.quiz-option:has(input:checked) { border-color: var(--accent); background: #F1F5FF; }
+.quiz-option:has(input:focus-visible) { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+.quiz-nav { display: flex; justify-content: space-between; gap: 12px; }
+
+/* ---------- Results ---------- */
+#result-box { max-width: 760px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 20px; }
+#result-box h2 { font-size: 36px; }
+#result-box[hidden], .quiz-section[hidden] { display: none; }
+
+.role-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 6px solid var(--accent);
+  border-radius: 20px;
+  padding: 28px;
+}
+.role-card h3 { font-size: 26px; }
+.role-card h4 { margin: 8px 0 0; font-size: 16px; }
+.role-why { font-weight: 600; }
+
+.badge {
+  align-self: flex-start;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.result-list { margin: 0; padding-left: 22px; display: grid; gap: 6px; color: var(--text-soft); }
+
+.save-form { background: var(--tint); border-radius: 20px; padding: 28px; }
+.save-form h3 { font-size: 22px; }
+
+/* ---------- Counselling ---------- */
+.counselling { background: var(--tint); }
+.counselling .request { padding-top: 72px; }
+.counselling-list { margin: 0; padding-left: 22px; display: grid; gap: 6px; color: var(--text-soft); font-size: 17px; }
+
+@media (max-width: 480px) {
+  .quiz-wrap h2, #result-box h2 { font-size: 30px; }
+  #quiz-box { padding: 20px; }
+  .quiz-question legend { font-size: 21px; }
+}

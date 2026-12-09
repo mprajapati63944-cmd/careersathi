@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career Guidance – CareerSathi</title>
+  <meta name="description" content="Take a free career quiz to find job roles that suit you, or book a 1:1 career counselling session.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="guidance.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <header class="container nav">
+    <a href="index.html" class="logo">CareerSathi</a>
+    <div class="nav-right">
+      <a href="resume.html" class="nav-link">Resume Services</a>
+      <a href="#quiz-section" class="btn btn-small">Take the quiz</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="container hero">
+    <div class="eyebrow">Career Guidance Studio</div>
+    <h1>Not sure which job is right for you?</h1>
+    <p class="lead">Answer 9 quick questions and see 3 job roles that may suit you, with the skills to build and how to start. Prefer to talk to a person? Book a 1:1 counselling session.</p>
+  </section>
+
+  <!-- Two ways -->
+  <section class="container choices">
+    <div class="choice-grid">
+      <a href="#quiz-section" class="card">
+        <div class="choice-tag">Free · about 3 minutes</div>
+        <h3>Career quiz</h3>
+        <p>Get your top 3 matching roles, the skills to learn and the first steps to take.</p>
+      </a>
+      <a href="#counselling" class="card">
+        <div class="choice-tag">1:1 with a person</div>
+        <h3>Career counselling</h3>
+        <p>Talk through your options and get a plan that fits your situation.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Quiz -->
+  <section id="quiz-section" class="quiz-section">
+    <div class="quiz-wrap">
+      <h2>Find your best-fit roles</h2>
+      <div id="quiz-box"></div>
+      <noscript>The quiz needs JavaScript. Please turn it on in your browser.</noscript>
+    </div>
+  </section>
+
+  <!-- Results (filled by guidance.js) -->
+  <section id="result-box" hidden></section>
+
+  <!-- Counselling -->
+  <section id="counselling" class="counselling">
+    <div class="request">
+      <h2>Book a 1:1 career counselling session</h2>
+      <p class="request-intro">Not sure what to do after your degree? Talk to a person who can help you decide. In the session we can discuss:</p>
+      <ul class="counselling-list">
+        <li>Which roles suit your degree, skills and interests</li>
+        <li>What to learn next and in what order</li>
+        <li>How to start applying for jobs and internships</li>
+      </ul>
+      <p class="request-intro">After you send the request, we will contact you to confirm the time, duration and price.</p>
+
+      <form id="counselling-form" class="request-form" novalidate>
+        <div class="field">
+          <label for="c-name">Full name</label>
+          <input id="c-name" type="text" required maxlength="100" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="c-email">Email address</label>
+          <input id="c-email" type="email" required maxlength="254" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="c-phone">Phone / WhatsApp (optional)</label>
+          <input id="c-phone" type="tel" maxlength="20" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="c-situation">Your situation</label>
+          <select id="c-situation" required>
+            <option value="">Select one</option>
+            <option value="student">Student (still studying)</option>
+            <option value="fresher">Fresh graduate looking for a job</option>
+            <option value="working">Working and want to switch</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-need">What do you need help with? (optional)</label>
+          <textarea id="c-need" rows="4" maxlength="2000"></textarea>
+        </div>
+        <label class="consent">
+          <input id="c-consent" type="checkbox" required>
+          <span>I agree that CareerSathi may use my details only to contact me about this request.</span>
+        </label>
+        <button type="submit" id="counselling-button" class="btn">Request a session</button>
+        <p id="counselling-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div>CareerSathi © 2026</div>
+      <div>Guidance, not a guarantee of selection.</div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="quiz-data.js"></script>
+  <script src="guidance.js"></script>
+</body>
+</html>
