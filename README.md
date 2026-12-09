@@ -6,4 +6,4 @@ Files:
 - `index.html` : the page content
 - `style.css` : all colors, fonts and layout
  
-No installation needed. Open `index.html` in a browser to preview.
+No installation needed. Open <a href="https://mprajapati63944-cmd.github.io/careersathi/"> careersathi</a> in a browser to preview.
