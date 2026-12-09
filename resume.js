@@ -1,8 +1,8 @@
 // ===== Resume Services page =====
 // Paste the SAME two values you used in script.js (Supabase Settings > API Keys).
 // Use the publishable key only. NEVER use the secret / service_role key here.
-const SUPABASE_URL = 'PASTE_YOUR_PROJECT_URL_HERE';
-const SUPABASE_KEY = 'PASTE_YOUR_PUBLISHABLE_KEY_HERE';
+const SUPABASE_URL = 'https://rxrclqkmjpgmsdphjfdu.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_wFCkZmR3DpJqdl2mqeTikA_LMvGm98o';
 
 const form = document.getElementById('request-form');
 const button = document.getElementById('request-button');
