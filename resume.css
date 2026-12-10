@@ -50,20 +50,22 @@
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
   font-size: 22px;
-  background: var(--ink);
-  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--ink);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 12px 16px;
   text-align: center;
 }
 
-.pkg-btn { background: var(--pkg-color); font-size: 16px; }
+.pkg-btn { font-size: 16px; }
 
-.pkg-blue   { --pkg-color: #1F4FD8; background: #F1F5FF; }
-.pkg-green  { --pkg-color: #14683A; background: #EFF8F3; }
-.pkg-orange { --pkg-color: #A35200; background: #FFF6EA; }
-.pkg-pink   { --pkg-color: #B0245A; background: #FFF0F5; }
-.pkg-purple { --pkg-color: #5B3FB0; background: #F5F1FD; }
+
+.pkg-blue   { --pkg-color: #6366F1; background: #F1F5FF; }
+.pkg-green  { --pkg-color: #22A06B; background: #EFF9F4; }
+.pkg-orange { --pkg-color: #F59E0B; background: #FFF8EC; }
+.pkg-pink   { --pkg-color: #EC4899; background: #FFF2F7; }
+.pkg-purple { --pkg-color: #8B5CF6; background: #F6F2FE; }
 
 .pkg-note { color: var(--text-soft); font-size: 15px; }
 

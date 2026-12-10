@@ -89,8 +89,9 @@
 .q-example {
   margin: 0;
   padding: 14px;
-  background: var(--ink);
-  color: #FFFFFF;
+  background: #F4F2FF;
+  color: var(--ink);
+  border: 1px solid var(--border);
   border-radius: 12px;
   font-size: 14px;
   white-space: pre-wrap;

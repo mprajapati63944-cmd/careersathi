@@ -7,6 +7,7 @@
   <meta name="description" content="CareerSathi helps fresh graduates build a resume, find the right job role and prepare for interviews.">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
 
@@ -22,13 +23,121 @@
   </header>
 
   <!-- Hero -->
-  <section class="container hero">
-    <div class="eyebrow">For fresh graduates</div>
-    <h1>You finished your degree. Now, how do you land the job?</h1>
-    <p class="lead">CareerSathi helps you build a proper resume, find the job role that fits you, and prepare for interviews, all in one place.</p>
-    <div class="hero-actions">
-      <a href="#waitlist" class="btn">Join the waitlist</a>
-      <a href="#features" class="btn btn-outline">See what you get</a>
+  <section class="hero-home">
+    <div class="aurora" aria-hidden="true">
+      <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="pill">For fresh graduates</span>
+        <h1>You finished your degree. Now, how do you <span class="grad-text">land the job?</span></h1>
+        <p class="lead">CareerSathi helps you build a proper resume, find the job role that fits you, and prepare for interviews, all in one place.</p>
+        <div class="hero-actions">
+          <a href="guidance.html" class="btn">Take the free career quiz</a>
+          <a href="#studios" class="btn btn-outline">See what you get</a>
+        </div>
+        <ul class="hero-points">
+          <li>Free career quiz</li>
+          <li>Expert-written resumes</li>
+          <li>Mock interviews</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="float-card fc-resume">
+          <div class="fr-head"><span class="fr-avatar"></span><span><span class="bar w70"></span><span class="bar w45 soft"></span></span></div>
+          <span class="fr-title">Summary</span>
+          <span class="bar w95"></span><span class="bar w80"></span>
+          <span class="fr-title">Skills</span>
+          <span class="fr-tags"><i></i><i></i><i></i><i></i></span>
+          <span class="fr-title">Experience</span>
+          <span class="bar w90"></span><span class="bar w60"></span>
+        </div>
+        <div class="float-card fc-match">
+          <span class="fm-label">Your best-fit role</span>
+          <strong>Data Analyst</strong>
+          <span class="badge">Strongest match</span>
+        </div>
+        <div class="float-card fc-check">
+          <span class="check-dot"></span>
+          <span>ATS-friendly format</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roles rows (Netflix-style) -->
+  <section class="roles" aria-labelledby="roles-title">
+    <div class="container roles-head">
+      <h2 id="roles-title">Not sure where you fit? Explore roles</h2>
+      <p>Take the quiz to see which of these may suit you.</p>
+    </div>
+    <div class="marquee ">
+      <div class="track">
+        <a href="guidance.html" class="role-poster g1"><span class="rp-name">Software Developer</span><span class="rp-tag">Build apps and websites</span></a>
+        <a href="guidance.html" class="role-poster g2"><span class="rp-name">Data Analyst</span><span class="rp-tag">Turn data into decisions</span></a>
+        <a href="guidance.html" class="role-poster g3"><span class="rp-name">Business Analyst</span><span class="rp-tag">Connect business and tech</span></a>
+        <a href="guidance.html" class="role-poster g4"><span class="rp-name">Digital Marketing</span><span class="rp-tag">Grow brands online</span></a>
+        <a href="guidance.html" class="role-poster g5"><span class="rp-name">Content Writer</span><span class="rp-tag">Words that get read</span></a>
+        <a href="guidance.html" class="role-poster g6"><span class="rp-name">UI/UX Designer</span><span class="rp-tag">Design easy-to-use apps</span></a>
+        <a href="guidance.html" class="role-poster g2"><span class="rp-name">HR &amp; Recruiting</span><span class="rp-tag">Hire and support people</span></a>
+        <a href="guidance.html" class="role-poster g1" tabindex="-1" aria-hidden="true"><span class="rp-name">Software Developer</span><span class="rp-tag">Build apps and websites</span></a>
+        <a href="guidance.html" class="role-poster g2" tabindex="-1" aria-hidden="true"><span class="rp-name">Data Analyst</span><span class="rp-tag">Turn data into decisions</span></a>
+        <a href="guidance.html" class="role-poster g3" tabindex="-1" aria-hidden="true"><span class="rp-name">Business Analyst</span><span class="rp-tag">Connect business and tech</span></a>
+        <a href="guidance.html" class="role-poster g4" tabindex="-1" aria-hidden="true"><span class="rp-name">Digital Marketing</span><span class="rp-tag">Grow brands online</span></a>
+        <a href="guidance.html" class="role-poster g5" tabindex="-1" aria-hidden="true"><span class="rp-name">Content Writer</span><span class="rp-tag">Words that get read</span></a>
+        <a href="guidance.html" class="role-poster g6" tabindex="-1" aria-hidden="true"><span class="rp-name">UI/UX Designer</span><span class="rp-tag">Design easy-to-use apps</span></a>
+        <a href="guidance.html" class="role-poster g2" tabindex="-1" aria-hidden="true"><span class="rp-name">HR &amp; Recruiting</span><span class="rp-tag">Hire and support people</span></a>
+      </div>
+    </div>
+    <div class="marquee reverse">
+      <div class="track">
+        <a href="guidance.html" class="role-poster g3"><span class="rp-name">Customer Support</span><span class="rp-tag">Keep customers happy</span></a>
+        <a href="guidance.html" class="role-poster g4"><span class="rp-name">Sales &amp; Business Dev</span><span class="rp-tag">Find and win customers</span></a>
+        <a href="guidance.html" class="role-poster g5"><span class="rp-name">Accounts &amp; Finance</span><span class="rp-tag">Keep the numbers right</span></a>
+        <a href="guidance.html" class="role-poster g6"><span class="rp-name">Operations</span><span class="rp-tag">Keep work running smoothly</span></a>
+        <a href="guidance.html" class="role-poster g1"><span class="rp-name">Software Testing</span><span class="rp-tag">Find bugs before users do</span></a>
+        <a href="guidance.html" class="role-poster g3"><span class="rp-name">IT Support</span><span class="rp-tag">Fix tech problems</span></a>
+        <a href="guidance.html" class="role-poster g2"><span class="rp-name">Trainer</span><span class="rp-tag">Teach and train others</span></a>
+        <a href="guidance.html" class="role-poster g3" tabindex="-1" aria-hidden="true"><span class="rp-name">Customer Support</span><span class="rp-tag">Keep customers happy</span></a>
+        <a href="guidance.html" class="role-poster g4" tabindex="-1" aria-hidden="true"><span class="rp-name">Sales &amp; Business Dev</span><span class="rp-tag">Find and win customers</span></a>
+        <a href="guidance.html" class="role-poster g5" tabindex="-1" aria-hidden="true"><span class="rp-name">Accounts &amp; Finance</span><span class="rp-tag">Keep the numbers right</span></a>
+        <a href="guidance.html" class="role-poster g6" tabindex="-1" aria-hidden="true"><span class="rp-name">Operations</span><span class="rp-tag">Keep work running smoothly</span></a>
+        <a href="guidance.html" class="role-poster g1" tabindex="-1" aria-hidden="true"><span class="rp-name">Software Testing</span><span class="rp-tag">Find bugs before users do</span></a>
+        <a href="guidance.html" class="role-poster g3" tabindex="-1" aria-hidden="true"><span class="rp-name">IT Support</span><span class="rp-tag">Fix tech problems</span></a>
+        <a href="guidance.html" class="role-poster g2" tabindex="-1" aria-hidden="true"><span class="rp-name">Trainer</span><span class="rp-tag">Teach and train others</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Studios -->
+  <section id="studios" class="container studios section">
+    <h2>Everything a fresher needs, in one place</h2>
+    <div class="studio-grid">
+      <article class="studio-card sc-blue">
+        <div class="studio-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg></div>
+        <h3>Resume Services</h3>
+        <p>Professionally written, ATS-friendly resumes, LinkedIn profiles and application documents.</p>
+        <a href="resume.html" class="btn btn-small">View packages</a>
+      </article>
+      <article class="studio-card sc-pink">
+        <div class="studio-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+        <h3>Career Guidance</h3>
+        <p>A free 9-question quiz that shows 3 roles that may suit you, plus 1:1 counselling.</p>
+        <a href="guidance.html" class="btn btn-small">Take the quiz</a>
+      </article>
+      <article class="studio-card sc-teal">
+        <div class="studio-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div>
+        <h3>Interview Prep</h3>
+        <p>Practise 40+ real HR, project and technical questions, then book a mock interview.</p>
+        <a href="interview.html" class="btn btn-small">Start practising</a>
+      </article>
+      <article class="studio-card sc-orange">
+        <div class="studio-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3z"/></svg></div>
+        <h3>Project Studio</h3>
+        <p>Learn to explain and defend your final-year project with confidence.</p>
+        <span class="soon">Coming soon</span>
+      </article>
     </div>
   </section>
 
@@ -44,70 +153,42 @@
     </div>
   </section>
 
-  <!-- Features -->
-  <section id="features" class="container features">
-    <h2>Everything a fresher needs, step by step</h2>
-    <div class="grid">
-      <div class="card">
-        <div class="card-num">01</div>
-        <h3>Resume builder</h3>
-        <p>Create a clean, ATS-friendly resume with simple templates, then match it to any job description.</p>
-      </div>
-      <div class="card">
-        <div class="card-num">02</div>
-        <h3>Right job guidance</h3>
-        <p>Tell us your skills and interests. See which roles suit you and which skills you still need.</p>
-      </div>
-      <div class="card">
-        <div class="card-num">03</div>
-        <h3>Interview practice</h3>
-        <p>Practise HR and technical questions, get feedback on your answers, and learn to explain your projects.</p>
-      </div>
-    </div>
-  </section>
-
   <!-- How it works -->
   <section class="how section">
     <div class="container">
       <h2>How it works</h2>
       <div class="grid">
-        <div>
-          <div class="step-title">1. Tell us about you</div>
-          <div class="step-text">Your education, skills and the kind of work you like.</div>
-        </div>
-        <div>
-          <div class="step-title">2. Get your plan</div>
-          <div class="step-text">A ready resume and a short list of roles that fit you.</div>
-        </div>
-        <div>
-          <div class="step-title">3. Practise and apply</div>
-          <div class="step-text">Prepare for interviews, then apply with confidence.</div>
-        </div>
+        <div class="how-step"><span class="step-num">1</span><div class="step-title">Tell us about you</div><div class="step-text">Your education, skills and the kind of work you like.</div></div>
+        <div class="how-step"><span class="step-num">2</span><div class="step-title">Get your plan</div><div class="step-text">A ready resume and a short list of roles that fit you.</div></div>
+        <div class="how-step"><span class="step-num">3</span><div class="step-title">Practise and apply</div><div class="step-text">Prepare for interviews, then apply with confidence.</div></div>
       </div>
     </div>
   </section>
 
   <!-- Waitlist -->
-  <section id="waitlist" class="waitlist">
-    <h2>Be the first to try CareerSathi</h2>
-    <p>We are building this with fresh graduates. Join the waitlist and tell us what would help you most.</p>
-    <form id="waitlist-form" class="waitlist-form">
-      <label for="email" class="sr-only">Email address</label>
-      <input id="email" type="email" name="email" placeholder="Your email address" required maxlength="254" autocomplete="email">
-      <button type="submit" id="waitlist-button" class="btn">Join waitlist</button>
-    </form>
-    <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
-    <p class="form-note">We will only use your email to tell you when CareerSathi launches.</p>
+  <section id="waitlist" class="container cta-wrap">
+    <div class="cta-card">
+      <h2>Be the first to try CareerSathi</h2>
+      <p>We are building this with fresh graduates. Join the waitlist and tell us what would help you most.</p>
+      <form id="waitlist-form" class="waitlist-form">
+        <label for="email" class="sr-only">Email address</label>
+        <input id="email" type="email" name="email" placeholder="Your email address" required maxlength="254" autocomplete="email">
+        <button type="submit" id="waitlist-button" class="btn">Join waitlist</button>
+      </form>
+      <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+      <p class="form-note">We will only use your email to tell you when CareerSathi launches.</p>
+    </div>
   </section>
 
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div>CareerSathi © 2026</div>
-      <div>Job Guidance, 99.9% guarantee of selection.</div>
+      <div>Guidance, not a guarantee of selection.</div>
     </div>
   </footer>
 
   <script src="script.js"></script>
+  <script src="motion.js"></script>
 </body>
 </html>
