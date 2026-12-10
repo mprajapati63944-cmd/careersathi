@@ -334,3 +334,53 @@ h1, h2, h3, p { margin: 0; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* =====================================================
+   Phones (600px and below): smaller text, tighter spacing
+   ===================================================== */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-x: hidden; }
+
+@media (max-width: 600px) {
+  .container { padding-left: 18px; padding-right: 18px; }
+
+  /* top bar */
+  .nav { padding-top: 14px; padding-bottom: 12px; gap: 10px; }
+  .logo { font-size: 22px; }
+  .nav-right { flex-wrap: wrap; gap: 8px 14px; }
+  .nav-link { font-size: 14px; }
+
+  /* buttons */
+  .btn { padding: 13px 22px; font-size: 16px; }
+  .btn-small { padding: 9px 16px; font-size: 14px; }
+  .btn-outline { padding: 11px 20px; }
+  .hero-actions { width: 100%; }
+  .hero-actions .btn { flex: 1 1 100%; text-align: center; }
+
+  /* text */
+  .hero { padding-top: 24px; padding-bottom: 40px; gap: 16px; }
+  .hero h1 { font-size: clamp(28px, 8vw, 34px); line-height: 1.12; }
+  .lead { font-size: 17px; }
+  .eyebrow, .pill { font-size: 12px; padding: 5px 12px; }
+
+  /* sections */
+  .section { padding-top: 44px; padding-bottom: 44px; }
+  .section h2 { font-size: 26px; }
+  .features { padding-top: 44px; padding-bottom: 44px; gap: 22px; }
+  .grid { gap: 14px; }
+
+  .card { padding: 22px; }
+  .card h3 { font-size: 20px; }
+  .quote { padding: 18px; font-size: 16px; }
+  .step-title { font-size: 18px; }
+
+  /* forms */
+  .waitlist { padding: 56px 20px; }
+  .waitlist h2 { font-size: 28px; }
+  .request { padding: 28px 20px 56px; }
+  .request h2 { font-size: 26px; }
+  .request-intro { font-size: 16px; }
+  .field input, .field select, .field textarea { padding: 12px; }
+
+  .footer .container { padding-top: 20px; padding-bottom: 20px; }
+}

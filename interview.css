@@ -116,3 +116,30 @@
   .section-block h2 { font-size: 30px; }
   .practice-q { font-size: 22px; }
 }
+
+/* ---------- Phones (600px and below) ---------- */
+@media (max-width: 600px) {
+  .section-block { padding-top: 44px; padding-bottom: 44px; gap: 16px; }
+  .section-block h2 { font-size: 26px; }
+  .section-intro { font-size: 16px; }
+
+  .practice-controls .field { min-width: 100%; }
+  .practice-controls .btn { width: 100%; }
+  .practice-card { padding: 20px; }
+  .practice-q { font-size: 20px; }
+
+  .chips { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .chip { padding: 12px 14px; }
+  .chip-label { font-size: 16px; }
+  .q-panel { padding: 16px; border-radius: 16px; }
+  .q-panel-head h3 { font-size: 20px; }
+  .q-item summary { padding: 14px 16px; }
+  .q-text { font-size: 16px; }
+  .q-body { padding: 0 16px 16px; }
+
+  .star-letter { font-size: 28px; }
+  .star-grid .card { padding: 18px; }
+  .star-example { padding: 16px; }
+  .checklist { font-size: 16px; }
+  .mock .request { padding-top: 44px; }
+}

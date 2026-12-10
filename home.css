@@ -179,3 +179,39 @@
   .track { animation: none; }
   .role-poster[aria-hidden="true"] { display: none; }
 }
+
+/* ---------- Phones (600px and below) ---------- */
+@media (max-width: 600px) {
+  .hero-home { padding: 4px 0 40px; }
+  .hero-copy { gap: 16px; }
+  .hero-copy h1 { font-size: clamp(28px, 8vw, 34px); }
+  .hero-points { font-size: 14px; gap: 8px 18px; }
+
+  .hero-visual { min-height: 340px; }
+  .fc-resume { padding: 14px; gap: 8px; }
+  .fr-avatar { width: 36px; height: 36px; }
+  .fc-match { padding: 14px 16px; }
+  .fc-match strong { font-size: 20px; }
+  .fc-check { padding: 10px 14px; font-size: 14px; }
+
+  .roles { padding: 8px 0 40px; }
+  .roles-head h2 { font-size: 24px; }
+  .roles-head p { font-size: 15px; }
+  .role-poster { width: 150px; height: 100px; padding: 14px; margin-right: 12px; }
+  .rp-name { font-size: 16px; }
+  .rp-tag { font-size: 12px; }
+
+  .studios { gap: 20px; }
+  .studios h2 { font-size: 26px; }
+  .studio-card { padding: 22px; gap: 10px; }
+  .studio-card h3 { font-size: 20px; }
+  .studio-icon { width: 46px; height: 46px; }
+  .studio-icon svg { width: 24px; height: 24px; }
+
+  .step-num { width: 34px; height: 34px; margin-bottom: 10px; }
+
+  .cta-wrap { padding-bottom: 48px; }
+  .cta-card { padding: 36px 18px; border-radius: 22px; }
+  .cta-card h2 { font-size: 26px; }
+  .cta-card > p { font-size: 16px; }
+}

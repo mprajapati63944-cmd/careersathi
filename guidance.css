@@ -92,3 +92,23 @@
   #quiz-box { padding: 20px; }
   .quiz-question legend { font-size: 21px; }
 }
+
+/* ---------- Phones (600px and below) ---------- */
+@media (max-width: 600px) {
+  .choices { padding-bottom: 40px; }
+  .quiz-section { padding: 44px 0; }
+  .quiz-wrap { padding: 0 18px; }
+  .quiz-wrap h2, #result-box h2 { font-size: 26px; }
+  #quiz-box { padding: 18px; gap: 16px; }
+  .quiz-question legend { font-size: 20px; margin-bottom: 10px; }
+  .quiz-option { padding: 13px; font-size: 16px; gap: 12px; }
+  .quiz-nav .btn { flex: 1; }
+
+  #result-box { padding: 44px 18px; }
+  .role-card { padding: 20px; }
+  .role-card h3 { font-size: 22px; }
+  .save-form { padding: 20px; }
+
+  .counselling .request { padding-top: 44px; }
+  .counselling-list { font-size: 16px; }
+}

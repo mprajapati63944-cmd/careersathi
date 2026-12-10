@@ -71,3 +71,14 @@
 
 /* ---------- Steps ---------- */
 .steps { display: flex; flex-direction: column; gap: 28px; }
+
+/* ---------- Phones (600px and below) ---------- */
+@media (max-width: 600px) {
+  .packages { padding-top: 44px; padding-bottom: 44px; gap: 20px; }
+  .packages h2, .steps h2 { font-size: 26px; }
+  .pkg { padding: 22px; gap: 12px; }
+  .pkg h3 { font-size: 19px; }
+  .pkg-price { font-size: 19px; padding: 10px 14px; }
+  .pkg-btn { width: 100%; }
+  .trust { font-size: 14px; gap: 8px 18px; }
+}
