@@ -1,0 +1,117 @@
+/* ===== Interview Prep page (extra styles; base styles are in style.css) ===== */
+
+.section-block { padding-top: 72px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 20px; }
+.section-block h2 { font-size: 36px; max-width: 700px; }
+.section-intro { color: var(--text-soft); font-size: 18px; max-width: 680px; }
+
+/* ---------- Practice mode ---------- */
+.practice { background: var(--card-bg); }
+.practice-controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.practice-controls .field { min-width: 220px; }
+
+.practice-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px;
+  max-width: 760px;
+}
+.practice-card:empty { display: none; }
+.practice-q { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.25; }
+.practice-hint { color: var(--text-soft); }
+
+/* ---------- Question bank ---------- */
+.chips { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+
+.chip {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  font-family: inherit;
+  text-align: left;
+  padding: 16px 18px;
+  min-height: 44px;
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  background: var(--card-bg);
+  color: var(--ink);
+  cursor: pointer;
+}
+.chip-label { font-weight: 600; font-size: 17px; }
+.chip-count { font-size: 14px; color: var(--text-soft); }
+.chip:hover { border-color: var(--accent); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+.chip[aria-pressed="true"] .chip-count { color: #FFFFFF; }
+.chip:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+.q-panel { display: flex; flex-direction: column; gap: 12px; background: var(--tint); border-radius: 20px; padding: 24px; }
+.q-panel[hidden] { display: none; }
+.q-panel-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.q-panel-head h3 { font-size: 24px; }
+
+.q-count { font-weight: 600; color: var(--text-soft); }
+.q-list { display: grid; gap: 12px; }
+
+.q-item { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; }
+.q-item[open] { border-color: var(--accent); }
+.q-item summary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 20px;
+  cursor: pointer;
+  list-style-position: inside;
+}
+.q-item summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 16px; }
+.q-text { font-weight: 600; font-size: 18px; }
+
+.q-cat {
+  align-self: flex-start;
+  background: var(--tint);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+/* "hidden" must win over display:flex, otherwise the answer shows straight away */
+.q-body[hidden] { display: none; }
+.q-body { display: flex; flex-direction: column; gap: 8px; padding: 0 20px 20px; }
+.q-body h4 { margin: 8px 0 0; font-size: 15px; }
+.q-body p { margin: 0; color: var(--text-soft); }
+
+.q-example {
+  margin: 0;
+  padding: 14px;
+  background: var(--ink);
+  color: #FFFFFF;
+  border-radius: 12px;
+  font-size: 14px;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+/* ---------- STAR and checklist ---------- */
+.star-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.star-grid .card { padding: 24px; }
+.star-letter { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 34px; color: var(--accent); }
+
+.star-example { background: var(--tint); border-radius: 16px; padding: 20px 24px; max-width: 760px; color: var(--text-soft); }
+.star-example strong { color: var(--ink); }
+
+.checklist { margin: 0; padding-left: 22px; display: grid; gap: 8px; font-size: 17px; color: var(--text-soft); }
+
+/* ---------- Mock interview ---------- */
+.mock { background: var(--tint); }
+.mock .request { padding-top: 72px; }
+
+@media (max-width: 480px) {
+  .section-block h2 { font-size: 30px; }
+  .practice-q { font-size: 22px; }
+}

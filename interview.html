@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interview Prep – CareerSathi</title>
+  <meta name="description" content="Practise HR, project, behavioural and technical interview questions with tips on how to answer, or book a mock interview.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="interview.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <header class="container nav">
+    <a href="index.html" class="logo">CareerSathi</a>
+    <div class="nav-right">
+      <a href="resume.html" class="nav-link">Resume Services</a>
+      <a href="guidance.html" class="nav-link">Career Guidance</a>
+      <a href="#mock" class="btn btn-small">Book a mock interview</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="container hero">
+    <div class="eyebrow">Interview Prep Studio</div>
+    <h1>Walk into your interview ready</h1>
+    <p class="lead">Practise real HR, project, behavioural and technical questions, learn how to answer them, and book a mock interview with feedback.</p>
+    <div class="hero-actions">
+      <a href="#practice" class="btn">Start practising</a>
+      <a href="#bank" class="btn btn-outline">Browse all questions</a>
+    </div>
+  </section>
+
+  <!-- Practice mode -->
+  <section id="practice" class="practice">
+    <div class="container section-block">
+      <h2>Practice mode</h2>
+      <p class="section-intro">Get a random question, answer it out loud like a real interview, then check how to answer it.</p>
+      <div class="practice-controls">
+        <div class="field">
+          <label for="practice-cat">Category</label>
+          <select id="practice-cat"></select>
+        </div>
+        <button type="button" id="practice-start" class="btn">Give me a question</button>
+      </div>
+      <div id="practice-card" class="practice-card" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- Question bank -->
+  <section id="bank" class="container section-block">
+    <h2>Question bank</h2>
+    <p class="section-intro">Choose a category to see its questions. Tap a question to see how to answer it.</p>
+    <div id="chips" class="chips" role="group" aria-label="Question categories"></div>
+    <div id="q-panel" class="q-panel" hidden>
+      <div class="q-panel-head">
+        <h3 id="q-panel-title"></h3>
+        <button type="button" id="q-close" class="btn btn-outline btn-small">Close</button>
+      </div>
+      <div id="q-count" class="q-count" aria-live="polite"></div>
+      <div id="q-list" class="q-list"></div>
+    </div>
+  </section>
+
+  <!-- STAR method -->
+  <section class="container section-block">
+    <h2>The STAR method</h2>
+    <p class="section-intro">Use STAR for behavioural questions like "Tell me about a time when...". It keeps your answer clear and short.</p>
+    <div class="star-grid">
+      <div class="card"><div class="star-letter">S</div><h3>Situation</h3><p>Set the scene in one or two sentences.</p></div>
+      <div class="card"><div class="star-letter">T</div><h3>Task</h3><p>What was your responsibility or goal?</p></div>
+      <div class="card"><div class="star-letter">A</div><h3>Action</h3><p>What did you do? This is the longest part.</p></div>
+      <div class="card"><div class="star-letter">R</div><h3>Result</h3><p>What happened? Add numbers if you can, and what you learned.</p></div>
+    </div>
+    <div class="star-example">
+      <strong>Example (to show the structure, use your own story):</strong>
+      <strong>S:</strong> In our final-year project, our team had two weeks left and the app kept crashing.
+      <strong>T:</strong> I was responsible for the database part.
+      <strong>A:</strong> I checked the error logs, found a slow query, and rewrote it with an index.
+      <strong>R:</strong> The app became stable and we finished on time. I learned to check logs before guessing.
+    </div>
+  </section>
+
+  <!-- Checklist -->
+  <section class="container section-block">
+    <h2>Before the interview</h2>
+    <ul class="checklist">
+      <li>Read the job description and note the top 3 skills asked for.</li>
+      <li>Research the company: what it does, its products and recent news.</li>
+      <li>Prepare 3 stories from your projects, studies or activities (use STAR).</li>
+      <li>Practise "Tell me about yourself" out loud until it feels natural.</li>
+      <li>Prepare 2 or 3 questions to ask the interviewer.</li>
+      <li>Keep your resume and documents ready. For online interviews, test your internet, camera and microphone.</li>
+      <li>Join 10 minutes early.</li>
+    </ul>
+  </section>
+
+  <!-- Mock interview -->
+  <section id="mock" class="mock">
+    <div class="request">
+      <h2>Book a mock interview</h2>
+      <p class="request-intro">Practise with a real person and get honest feedback on your answers, your communication and what to improve. After you send the request, we will contact you to confirm the time, duration and price.</p>
+
+      <form id="mock-form" class="request-form" novalidate>
+        <div class="field">
+          <label for="m-name">Full name</label>
+          <input id="m-name" type="text" required maxlength="100" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="m-email">Email address</label>
+          <input id="m-email" type="email" required maxlength="254" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="m-phone">Phone / WhatsApp (optional)</label>
+          <input id="m-phone" type="tel" maxlength="20" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="m-type">Interview type</label>
+          <select id="m-type" required>
+            <option value="">Select one</option>
+            <option value="hr">HR interview</option>
+            <option value="technical">Technical interview</option>
+            <option value="both">Both HR and technical</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="m-role">Role you are preparing for (optional)</label>
+          <input id="m-role" type="text" maxlength="100" placeholder="For example: Data Analyst">
+        </div>
+        <div class="field">
+          <label for="m-notes">Anything else we should know? (optional)</label>
+          <textarea id="m-notes" rows="3" maxlength="2000" placeholder="Interview date, topics, or your preferred time"></textarea>
+        </div>
+        <label class="consent">
+          <input id="m-consent" type="checkbox" required>
+          <span>I agree that CareerSathi may use my details only to contact me about this request.</span>
+        </label>
+        <button type="submit" id="mock-button" class="btn">Request a mock interview</button>
+        <p id="mock-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div>CareerSathi © 2026</div>
+      <div>Guidance, not a guarantee of selection.</div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="interview-data.js"></script>
+  <script src="interview.js"></script>
+</body>
+</html>
