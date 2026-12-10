@@ -8,5 +8,8 @@ Files:
 - `resume.html`, `resume.css`, `resume.js` : Resume Services page
 - `guidance.html`, `guidance.css`, `guidance.js`, `quiz-data.js` : Career Guidance page (quiz questions and roles are in `quiz-data.js`)
 - `config.js` : Supabase URL and publishable key (used by the guidance page)
+- `home.css` : styles only for the home page
+- `motion.js` : scroll fade-in animation (all pages)
+- `interview.html`, `interview.css`, `interview.js`, `interview-data.js` : Interview Prep page (questions are in `interview-data.js`)
  
 No installation needed. Open <a href="https://mprajapati63944-cmd.github.io/careersathi/"> careersathi</a> in a browser to preview.
