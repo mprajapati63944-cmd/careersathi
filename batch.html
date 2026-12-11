@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit Candidates – CareerSathi</title>
+  <meta name="description" content="Enter the details of your candidates in one place and send them to CareerSathi for US and UK format resumes and documents.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="batch.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <header class="container nav">
+    <a href="index.html" class="logo">CareerSathi</a>
+    <div class="nav-right">
+      <a href="business.html" class="nav-link">For Business</a>
+      <a href="resume.html" class="nav-link">Resume Services</a>
+      <a href="#submit-area" class="btn btn-small">Submit batch</a>
+    </div>
+  </header>
+
+  <main class="container batch">
+
+    <section class="batch-head">
+      <div class="eyebrow">For Business</div>
+      <h1>Submit your candidates’ details</h1>
+      <p class="lead">Enter all your candidates here, one after another. Tell us the date each request came in and the date you need it back. Please share only real, true information.</p>
+    </section>
+
+    <div id="form-area">
+
+      <!-- Step 1 -->
+      <section class="step-box">
+        <h2><span class="step-no">1</span> Your company</h2>
+        <div class="row">
+          <div class="field"><label for="bc-company">Company name</label><input id="bc-company" type="text" maxlength="150" autocomplete="organization"></div>
+          <div class="field"><label for="bc-contact">Contact person</label><input id="bc-contact" type="text" maxlength="100" autocomplete="name"></div>
+          <div class="field"><label for="bc-email">Contact email</label><input id="bc-email" type="email" maxlength="254" autocomplete="email"></div>
+          <div class="field">
+            <label for="bc-format">Document format</label>
+            <select id="bc-format">
+              <option value="">Select one</option>
+              <option value="us">US format</option>
+              <option value="uk">UK format</option>
+              <option value="both">Both US and UK</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="field"><label for="bc-ref">Quote number or reference code (if you have one)</label><input id="bc-ref" type="text" maxlength="60"></div>
+        </div>
+      </section>
+
+      <!-- Step 2 -->
+      <section class="step-box">
+        <h2><span class="step-no">2</span> Personal details</h2>
+        <label class="switch-row">
+          <input id="personal-switch" type="checkbox">
+          <span>I want to include my candidates’ personal details (name, email, phone). Leave this off if you prefer not to share them. Candidates will then be labelled Candidate 1, 2, 3.</span>
+        </label>
+      </section>
+
+      <!-- Step 3 -->
+      <section class="step-box">
+        <div class="cand-head">
+          <h2><span class="step-no">3</span> Your candidates</h2>
+          <span id="cand-count" class="cand-count"></span>
+        </div>
+        <div id="cands" class="cands"></div>
+        <button type="button" id="add-cand" class="btn btn-outline">+ Add a candidate</button>
+      </section>
+
+      <!-- Step 4 -->
+      <section id="submit-area" class="step-box">
+        <h2><span class="step-no">4</span> Confirm and send</h2>
+        <label class="consent">
+          <input id="b-declare" type="checkbox">
+          <span>I confirm that all the details I have entered are true and describe the candidates’ own real education, work and projects. I understand CareerSathi will not add anything that is not real.</span>
+        </label>
+        <label class="consent">
+          <input id="b-consent" type="checkbox">
+          <span>I agree that CareerSathi may use these details only to prepare the requested documents and to contact me about this batch.</span>
+        </label>
+        <div class="submit-row">
+          <button type="button" id="submit-btn" class="btn">Send all candidates</button>
+          <button type="button" id="clear-draft" class="btn btn-outline">Clear draft</button>
+        </div>
+        <p id="batch-message" class="form-message" role="status" aria-live="polite"></p>
+        <p class="form-note">Your entries are saved as a draft in this browser while you work, so you will not lose them if you close the tab. Do not leave a draft on a shared computer. Use “Clear draft” to remove it.</p>
+      </section>
+    </div>
+
+    <!-- Shown after a successful send -->
+    <section id="done" class="done" hidden>
+      <h2>Thank you, your batch has been sent</h2>
+      <p>Your batch reference is <strong id="done-ref"></strong>. Please keep it. We will contact you to confirm the work and the price.</p>
+      <a href="business.html" class="btn">Back to For Business</a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>CareerSathi © 2026</div>
+      <div>Guidance, not a guarantee of selection.</div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="batch.js"></script>
+</body>
+</html>

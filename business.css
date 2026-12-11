@@ -1,0 +1,67 @@
+/* ===== For Business page (extra styles; base styles are in style.css) ===== */
+
+.trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+.trust li::before { content: "\2713"; color: var(--accent); margin-right: 8px; }
+
+.biz-section { display: flex; flex-direction: column; gap: 24px; }
+.biz-section .grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.card p { margin: 0; }
+
+/* the "only real experience" promise */
+.policy-note {
+  background: linear-gradient(135deg, #EEF2FF, #FDF2F8);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 32px;
+  max-width: 860px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.policy-note h3 { font-size: 24px; }
+.policy-note p { color: var(--text-soft); font-size: 17px; }
+
+/* template download */
+.template-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 28px 32px;
+  box-shadow: var(--shadow);
+  margin-top: 8px;
+}
+.template-box > div { flex: 1 1 320px; display: flex; flex-direction: column; gap: 6px; }
+.template-box h3 { font-size: 22px; }
+.template-box p { color: var(--text-soft); }
+
+/* checkbox group in the form */
+.checks { border: 0; margin: 0; padding: 0; min-width: 0; }
+.checks legend { font-weight: 600; font-size: 15px; padding: 0; margin-bottom: 8px; }
+.check { display: flex; align-items: center; gap: 12px; padding: 12px 14px; margin-bottom: 8px; background: var(--card-bg); border: 2px solid var(--border); border-radius: 12px; cursor: pointer; font-size: 16px; }
+.check input { width: 20px; height: 20px; accent-color: var(--accent); flex-shrink: 0; }
+.check:has(input:checked) { border-color: var(--accent); background: #F1F5FF; }
+
+/* Phones (600px and below) */
+@media (max-width: 600px) {
+  .biz-section { gap: 18px; }
+  .policy-note { padding: 22px; }
+  .policy-note h3 { font-size: 20px; }
+  .policy-note p { font-size: 16px; }
+  .template-box { padding: 22px; }
+  .template-box .btn { width: 100%; text-align: center; }
+  .trust { font-size: 14px; gap: 8px 18px; }
+}

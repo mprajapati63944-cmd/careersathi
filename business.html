@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For Business – CareerSathi</title>
+  <meta name="description" content="US and UK format resumes, cover letters, project explanations and support documents for companies, written from your candidates' real experience.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="business.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <header class="container nav">
+    <a href="index.html" class="logo">CareerSathi</a>
+    <div class="nav-right">
+      <a href="resume.html" class="nav-link">Resume Services</a>
+      <a href="guidance.html" class="nav-link">Career Guidance</a>
+      <a href="interview.html" class="nav-link">Interview Prep</a>
+      <a href="#quote" class="btn btn-small">Request a quote</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="container hero">
+    <div class="eyebrow">For Business</div>
+    <h1>US and UK format resumes and documents for your candidates</h1>
+    <p class="lead">Need resumes, cover letters and interview support documents for your team or candidates? We prepare them in clean US and UK formats, written from each person’s real experience.</p>
+    <div class="hero-actions">
+      <a href="#quote" class="btn">Request a quote</a>
+      <a href="batch.html" class="btn btn-outline">Submit candidates</a>
+    </div>
+    <ul class="trust">
+      <li>Word and PDF delivery</li>
+      <li>Clear deadlines</li>
+      <li>Confidential handling</li>
+    </ul>
+  </section>
+
+  <!-- What we prepare -->
+  <section class="container section biz-section">
+    <h2>What we prepare</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-num">01</div>
+        <h3>Resume / CV</h3>
+        <p>A clean, ATS-friendly resume in the format used in the US or UK, built from the candidate’s real education, work and skills.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">02</div>
+        <h3>Cover letters</h3>
+        <p>Role-specific cover letters and short self-introductions for each application.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">03</div>
+        <h3>Project explanations</h3>
+        <p>A clear write-up of each real project: the problem, the tools, the candidate’s own part and the result.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">04</div>
+        <h3>Support documents</h3>
+        <p>Interview preparation notes, templates and guides tailored to the candidate’s profile.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Honest-work promise -->
+  <section class="container">
+    <div class="policy-note">
+      <h3>Our one rule: only real experience</h3>
+      <p>We write only from the information your candidates give us. We never add jobs, employers, skills, degrees or projects that are not real. Every candidate confirms their details are true before we start.</p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="container section biz-section">
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><div class="card-num">01</div><h3>Send an enquiry</h3><p>Fill the short quote form below.</p></div>
+      <div class="card"><div class="card-num">02</div><h3>We agree the scope</h3><p>We confirm the documents, quantity, deadline and price with you in writing.</p></div>
+      <div class="card"><div class="card-num">03</div><h3>You submit the candidates</h3><p>Enter each candidate’s real details on our form. No links or logins for candidates.</p></div>
+      <div class="card"><div class="card-num">04</div><h3>We prepare the documents</h3><p>We write them in US or UK format and send Word and PDF files.</p></div>
+      <div class="card"><div class="card-num">05</div><h3>Revisions and final delivery</h3><p>We make the agreed revisions and deliver the final files.</p></div>
+    </div>
+  </section>
+
+  <!-- Submit candidates -->
+  <section class="container">
+    <div class="template-box">
+      <div>
+        <h3>Ready to send your candidates?</h3>
+        <p>Enter all your candidates in one place. For each one, add the details, the date the request came in and the date you need it back. You decide whether to include personal details like name, email and phone.</p>
+      </div>
+      <a href="batch.html" class="btn">Submit candidates</a>
+    </div>
+  </section>
+
+  <!-- Quote form -->
+  <section id="quote" class="request">
+    <h2>Request a quote</h2>
+    <p class="request-intro">Tell us what you need. We will contact you to agree the scope and price. Candidate details are used only to prepare their documents.</p>
+
+    <form id="biz-form" class="request-form" novalidate>
+      <div class="field">
+        <label for="b-company">Company name</label>
+        <input id="b-company" type="text" required maxlength="150" autocomplete="organization">
+      </div>
+      <div class="field">
+        <label for="b-contact">Contact person</label>
+        <input id="b-contact" type="text" required maxlength="100" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="b-email">Email address</label>
+        <input id="b-email" type="email" required maxlength="254" autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="b-phone">Phone / WhatsApp (optional)</label>
+        <input id="b-phone" type="tel" maxlength="20" autocomplete="tel">
+      </div>
+      <div class="field">
+        <label for="b-country">Document format needed</label>
+        <select id="b-country" required>
+          <option value="">Select one</option>
+          <option value="us">US format</option>
+          <option value="uk">UK format</option>
+          <option value="both">Both US and UK</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <fieldset class="field checks">
+        <legend>Documents needed</legend>
+        <label class="check"><input type="checkbox" name="docs" value="Resume / CV"> <span>Resume / CV</span></label>
+        <label class="check"><input type="checkbox" name="docs" value="Cover letters"> <span>Cover letters</span></label>
+        <label class="check"><input type="checkbox" name="docs" value="Project explanations"> <span>Project explanations</span></label>
+        <label class="check"><input type="checkbox" name="docs" value="Support documents"> <span>Support documents</span></label>
+      </fieldset>
+
+      <div class="field">
+        <label for="b-volume">How many candidates?</label>
+        <select id="b-volume" required>
+          <option value="">Select one</option>
+          <option value="1-5">1 to 5</option>
+          <option value="6-15">6 to 15</option>
+          <option value="16-30">16 to 30</option>
+          <option value="30+">More than 30</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="b-type">One-time or regular work?</label>
+        <select id="b-type" required>
+          <option value="">Select one</option>
+          <option value="one-time">One-time</option>
+          <option value="monthly">Regular, every month</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="b-deadline">Deadline (optional)</label>
+        <input id="b-deadline" type="text" maxlength="100" placeholder="For example: within 5 days">
+      </div>
+      <div class="field">
+        <label for="b-notes">Anything else? (optional)</label>
+        <textarea id="b-notes" rows="4" maxlength="2000" placeholder="Roles, industries, formats you already use"></textarea>
+      </div>
+
+      <label class="consent">
+        <input id="b-honest" type="checkbox" required>
+        <span>I understand that CareerSathi writes documents only from real, true information provided by the candidates, and does not add experience, employers, skills or projects that are not real.</span>
+      </label>
+      <label class="consent">
+        <input id="b-consent" type="checkbox" required>
+        <span>I agree that CareerSathi may use these details only to contact me about this request.</span>
+      </label>
+
+      <button type="submit" id="biz-button" class="btn">Send enquiry</button>
+      <p id="biz-message" class="form-message" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div>CareerSathi © 2026</div>
+      <div>Guidance, not a guarantee of selection.</div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="business.js"></script>
+  <script src="motion.js"></script>
+</body>
+</html>

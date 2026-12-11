@@ -1,0 +1,76 @@
+/* ===== Submit Candidates page (shared form styles are in style.css) ===== */
+
+.batch { padding-bottom: 72px; display: flex; flex-direction: column; gap: 24px; }
+.batch-head { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding-top: 28px; }
+.batch-head h1 { font-size: clamp(28px, 5vw, 46px); line-height: 1.12; }
+#form-area { display: flex; flex-direction: column; gap: 20px; }
+
+.step-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+.step-box h2 { font-size: 24px; display: flex; align-items: center; gap: 12px; }
+.step-no { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #FFFFFF; display: inline-grid; place-items: center; font-size: 16px; flex-shrink: 0; }
+
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+
+.switch-row { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; color: var(--text-soft); cursor: pointer; }
+.switch-row input { width: 22px; height: 22px; margin-top: 2px; flex-shrink: 0; accent-color: var(--accent); }
+
+/* ---------- Candidates ---------- */
+.cand-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+.cand-count { font-weight: 600; color: var(--text-soft); }
+.cands { display: flex; flex-direction: column; gap: 14px; }
+
+.cand { background: var(--bg); border: 2px solid var(--border); border-radius: 18px; }
+.cand[open] { border-color: #C7C2F0; }
+.cand summary { padding: 16px 20px; cursor: pointer; font-weight: 600; font-size: 18px; }
+.cand summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 16px; }
+.cand-body { display: flex; flex-direction: column; gap: 18px; padding: 4px 20px 22px; }
+
+.personal-row { padding: 14px; background: var(--tint); border-radius: 14px; }
+.sub-title { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; margin: 0; }
+
+.checks-inline { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.checks-inline legend { font-weight: 600; font-size: 15px; padding: 0; margin-bottom: 8px; }
+.check-chip { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--card-bg); border: 2px solid var(--border); border-radius: 12px; cursor: pointer; font-size: 15px; }
+.check-chip input { width: 18px; height: 18px; accent-color: var(--accent); }
+.check-chip:has(input:checked) { border-color: var(--accent); background: #F1F5FF; }
+
+.block-list { display: flex; flex-direction: column; gap: 12px; }
+.block { display: flex; flex-direction: column; gap: 12px; padding: 16px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; }
+.block-top { display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 14px; color: var(--text-soft); }
+
+.mini-btn { font-family: inherit; font-size: 14px; font-weight: 600; padding: 8px 14px; min-height: 40px; border: 2px solid var(--border); border-radius: 10px; background: var(--card-bg); color: var(--ink); cursor: pointer; }
+.mini-btn:hover { border-color: var(--accent); }
+.mini-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.mini-btn.danger { color: #B3261E; }
+.mini-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+.cand-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.submit-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.done { background: var(--card-bg); border: 1px solid var(--border); border-radius: 24px; padding: 40px 28px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; box-shadow: var(--shadow); }
+.done[hidden] { display: none; }
+.done h2 { font-size: 28px; }
+.done p { color: var(--text-soft); font-size: 17px; }
+
+/* ---------- Phones (600px and below) ---------- */
+@media (max-width: 600px) {
+  .batch { gap: 18px; padding-bottom: 48px; }
+  .step-box { padding: 20px 16px; border-radius: 18px; }
+  .step-box h2 { font-size: 20px; }
+  .cand summary { padding: 14px 16px; font-size: 16px; }
+  .cand-body { padding: 4px 14px 18px; }
+  .block { padding: 12px; }
+  .submit-row .btn { width: 100%; text-align: center; }
+  .done { padding: 28px 20px; }
+  .done h2 { font-size: 22px; }
+}
