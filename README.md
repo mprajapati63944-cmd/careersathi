@@ -15,4 +15,4 @@ Files:
 - `motion.js` : scroll fade-in animation (all pages)
 - `interview.html`, `interview.css`, `interview.js`, `interview-data.js` : Interview Prep page (questions are in `interview-data.js`)
  
-No installation needed. Open <a href="https://mprajapati63944-cmd.github.io/careersathi/"> careersathi</a> in a browser to preview.
+No installation needed. Open <a href="https://careersathi.pages.dev/"> careersathi</a> in a browser to preview.
