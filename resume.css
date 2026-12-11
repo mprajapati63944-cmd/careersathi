@@ -67,6 +67,53 @@
 .pkg-pink   { --pkg-color: #EC4899; background: #FFF2F7; }
 .pkg-purple { --pkg-color: #8B5CF6; background: #F6F2FE; }
 
+.pkg-teal   { --pkg-color: #0891B2; background: #EEFAFD; }
+.pkg-badge  { align-self: flex-start; background: var(--ink); color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 4px 12px; border-radius: 20px; }
+
+/* two small price tiles at the bottom of a package */
+.price-tiles { display: flex; flex-direction: column; gap: 10px; }
+.price-tile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  text-align: left;
+  font-family: inherit;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.price-tile:hover { border-color: var(--pkg-color); transform: translateY(-2px); box-shadow: 0 8px 18px rgba(79, 70, 229, 0.12); }
+.price-tile:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.pt-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pt-label { font-weight: 700; font-size: 15px; }
+.pt-note { font-size: 13px; line-height: 1.3; color: var(--text-soft); }
+.pt-price { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 16px; white-space: nowrap; }
+.price-tile.is-free { background: #F0FDF4; border-color: #BBF7D0; }
+.price-tile.is-free .pt-price { color: #15803D; font-size: 18px; }
+
+/* fresher offer strip */
+.fresher-wrap { padding-bottom: 8px; }
+.fresher-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 16px;
+  padding: 14px 20px;
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  border-radius: 16px;
+}
+.fresher-strip p { margin: 0; font-size: 17px; }
+.fresher-pill { background: #FFEDD5; color: #9A3412; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 12px; border-radius: 20px; }
+.fresher-check { background: #FFF7ED; border: 1px solid #FED7AA; border-radius: 12px; padding: 12px 14px; color: var(--ink); }
+
 .pkg-note { color: var(--text-soft); font-size: 15px; }
 
 /* ---------- Steps ---------- */
@@ -74,6 +121,10 @@
 
 /* ---------- Phones (600px and below) ---------- */
 @media (max-width: 600px) {
+  .fresher-strip { flex-direction: column; text-align: center; padding: 14px 16px; gap: 8px; }
+  .fresher-strip p { font-size: 16px; }
+  .fresher-strip .btn { width: 100%; text-align: center; }
+  .pt-label { font-size: 14px; }
   .packages { padding-top: 44px; padding-bottom: 44px; gap: 20px; }
   .packages h2, .steps h2 { font-size: 26px; }
   .pkg { padding: 22px; gap: 12px; }

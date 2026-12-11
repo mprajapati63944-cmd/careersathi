@@ -27,7 +27,7 @@
   <section class="container hero">
     <div class="eyebrow">Resume Studio</div>
     <h1>ATS resume services, built around your profile</h1>
-    <p class="lead">A resume written to get noticed. Choose a package, tell us about yourself, and get a professional resume as PDF and editable Word file in 2 to 3 working days.</p>
+    <p class="lead">A resume written to get noticed. Choose a package, tell us about yourself, and get a professional resume as PDF and editable Word file in 2 to 4 working days.</p>
     <div class="hero-actions">
       <a href="#request" class="btn">Get your resume today</a>
       <a href="#packages" class="btn btn-outline">See packages</a>
@@ -37,6 +37,15 @@
       <li>Quality assured</li>
       <li>Friendly support</li>
     </ul>
+  </section>
+
+  <!-- Fresher offer -->
+  <section class="container fresher-wrap">
+    <div class="fresher-strip">
+      <span class="fresher-pill">Fresher offer</span>
+      <p>Just graduated? Get an <strong>extra discount</strong> on any package.</p>
+      <a href="#request" class="btn btn-small">Claim offer</a>
+    </div>
   </section>
 
   <!-- Who is this for -->
@@ -70,23 +79,28 @@
         <div class="pkg-price">₹499 – ₹699</div>
         <button type="button" class="btn pkg-btn" data-package="ats-optimization">Choose this</button>
       </article>
-
       <article class="pkg pkg-green">
         <h3>Resume from Scratch</h3>
         <p class="pkg-intro">Don’t have a proper resume yet? We’ll create it for you.</p>
         <ul class="pkg-list">
           <li>Complete resume creation</li>
           <li>Professional content writing</li>
-          <li>ATS formatting</li>
-          <li>Skills &amp; keyword optimization</li>
+          <li>Written around your profile</li>
           <li>1–2 revisions</li>
         </ul>
-        <div class="pkg-price">₹499 – ₹699</div>
-        <button type="button" class="btn pkg-btn" data-package="from-scratch">Choose this</button>
+        <div class="price-tiles">
+          <button type="button" class="price-tile pkg-btn" data-package="scratch-basic">
+            <span class="pt-text"><span class="pt-label">Basic</span><span class="pt-note">Clean, simple layout</span></span>
+            <span class="pt-price">₹699 – ₹999</span>
+          </button>
+          <button type="button" class="price-tile pkg-btn" data-package="scratch-ats">
+            <span class="pt-text"><span class="pt-label">ATS</span><span class="pt-note">ATS format, keywords + all documents free</span></span>
+            <span class="pt-price">₹1,199 – ₹1,799</span>
+          </button>
+        </div>
       </article>
-
       <article class="pkg pkg-orange">
-        <h3>Job-Tailored ATS Resume</h3>
+        <h3>Job-Tailored Resume</h3>
         <p class="pkg-intro">Applying for a specific job? Get a resume that matches the job description.</p>
         <ul class="pkg-list">
           <li>JD analysis &amp; keyword mapping</li>
@@ -95,10 +109,17 @@
           <li>ATS-friendly format</li>
           <li>1–2 revisions</li>
         </ul>
-        <div class="pkg-price">₹499 – ₹699</div>
-        <button type="button" class="btn pkg-btn" data-package="job-tailored">Choose this</button>
+        <div class="price-tiles">
+          <button type="button" class="price-tile pkg-btn" data-package="job-optimize">
+            <span class="pt-text"><span class="pt-label">Optimize my resume</span><span class="pt-note">Improve the resume you already have</span></span>
+            <span class="pt-price">₹599 – ₹899</span>
+          </button>
+          <button type="button" class="price-tile pkg-btn" data-package="job-scratch">
+            <span class="pt-text"><span class="pt-label">New resume for a job</span><span class="pt-note">Written from scratch for that job</span></span>
+            <span class="pt-price">₹1,299 – ₹1,999</span>
+          </button>
+        </div>
       </article>
-
       <article class="pkg pkg-pink">
         <h3>LinkedIn Profile Optimization</h3>
         <p class="pkg-intro">Build a professional profile that attracts opportunities.</p>
@@ -106,14 +127,12 @@
           <li>Profile headline &amp; about section</li>
           <li>Skills &amp; experience optimization</li>
           <li>Keyword-rich content</li>
-          <li>Recommendations guidance</li>
           <li>Profile makeover (text + tips)</li>
           <li>1–2 revisions</li>
         </ul>
         <div class="pkg-price">₹499 – ₹699</div>
         <button type="button" class="btn pkg-btn" data-package="linkedin">Choose this</button>
       </article>
-
       <article class="pkg pkg-purple">
         <h3>Allotment Documents</h3>
         <p class="pkg-intro">A complete set of documents for applications and interviews.</p>
@@ -122,15 +141,36 @@
           <li>Project explanation</li>
           <li>Self introduction (bio)</li>
           <li>Support documents (templates / guides)</li>
-          <li>Customized for your profile</li>
           <li>1–2 revisions</li>
         </ul>
-        <div class="pkg-price">₹499 – ₹699</div>
-        <button type="button" class="btn pkg-btn" data-package="documents">Choose this</button>
+        <div class="price-tiles">
+          <button type="button" class="price-tile pkg-btn is-free" data-package="scratch-ats">
+            <span class="pt-text"><span class="pt-label">With ATS Resume from Scratch</span><span class="pt-note">Included when you choose the ATS level</span></span>
+            <span class="pt-price">Free</span>
+          </button>
+          <button type="button" class="price-tile pkg-btn" data-package="documents">
+            <span class="pt-text"><span class="pt-label">Bought separately</span><span class="pt-note">Documents only, no resume</span></span>
+            <span class="pt-price">₹499 – ₹699</span>
+          </button>
+        </div>
+      </article>
+      <article class="pkg pkg-teal">
+        <span class="pkg-badge">Complete package</span>
+        <h3>Complete Career Bundle</h3>
+        <p class="pkg-intro">Resume, LinkedIn and all application documents in one package.</p>
+        <ul class="pkg-list">
+          <li>ATS-friendly resume from scratch</li>
+          <li>LinkedIn profile optimization</li>
+          <li>Cover letter, project explanation, bio and support documents</li>
+          <li>Keywords optimized across everything</li>
+          <li>1–2 revisions</li>
+        </ul>
+        <div class="pkg-price">₹1,999 – ₹2,799</div>
+        <button type="button" class="btn pkg-btn" data-package="bundle">Choose this</button>
       </article>
 
     </div>
-    <p class="pkg-note">The exact price depends on your profile and is confirmed with you before you pay.</p>
+    <p class="pkg-note">Freshers get an extra discount on every package. The exact price depends on your profile and is confirmed with you before you pay.</p>
   </section>
 
   <!-- Delivery -->
@@ -140,7 +180,7 @@
       <div class="grid">
         <div>
           <div class="step-title">Standard delivery</div>
-          <div class="step-text">2 to 3 working days</div>
+          <div class="step-text">2 to 4 working days</div>
         </div>
         <div>
           <div class="step-title">Final format</div>
@@ -171,7 +211,7 @@
       <div class="card">
         <div class="card-num">03</div>
         <h3>Receive and revise</h3>
-        <p>Get your files in 2 to 3 working days, then ask for your included revisions.</p>
+        <p>Get your files in 2 to 4 working days, then ask for your included revisions.</p>
       </div>
     </div>
   </section>
@@ -199,16 +239,23 @@
         <select id="package" name="package" required>
           <option value="">Select a package</option>
           <option value="ats-optimization">ATS Resume Optimization</option>
-          <option value="from-scratch">Resume from Scratch</option>
-          <option value="job-tailored">Job-Tailored ATS Resume</option>
+          <option value="scratch-basic">Resume from Scratch – Basic</option>
+          <option value="scratch-ats">Resume from Scratch – ATS (documents free)</option>
+          <option value="job-optimize">Job-Tailored – Optimize my resume</option>
+          <option value="job-scratch">Job-Tailored – New resume for a job</option>
           <option value="linkedin">LinkedIn Profile Optimization</option>
-          <option value="documents">Allotment Documents</option>
+          <option value="documents">Allotment Documents (separately)</option>
+          <option value="bundle">Complete Career Bundle</option>
         </select>
       </div>
       <div class="field">
         <label for="details">About you and the job you want (optional)</label>
         <textarea id="details" name="details" rows="4" maxlength="2000" placeholder="Your course, skills, target role, or a job link"></textarea>
       </div>
+      <label class="consent fresher-check">
+        <input id="fresher" name="fresher" type="checkbox">
+        <span><strong>I am a fresher</strong> (0 to 1 year of experience). Please apply the fresher offer.</span>
+      </label>
       <label class="consent">
         <input id="consent" name="consent" type="checkbox" required>
         <span>I agree that CareerSathi may use my details only to contact me about this request.</span>
@@ -226,6 +273,7 @@
     </div>
   </footer>
 
+  <script src="fresher.js"></script>
   <script src="resume.js"></script>
   <script src="motion.js"></script>
 </body>
